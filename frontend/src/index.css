@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add this to ensure the background is always black even if React is loading */
+body {
+  background-color: #0a0b10;
+  margin: 0;
+}
